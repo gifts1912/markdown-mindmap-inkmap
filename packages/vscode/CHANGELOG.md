@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.51
+
+- **Restructure sequence and state diagrams on the canvas**: besides changing text, give a participant an alias, add a reply to a message (Tab), reverse it, change its arrow or delete it; give a state a next state (Tab), a transition to another state, or delete it. Each change is written back as Mermaid source.
+- **DeepSeek Harness: a "Mind map" button on changed files**: each Markdown file in a turn's changed-files card gets the button. A file that cannot be opened says why and shows its path.
+- **DeepSeek Harness: copying works in the panel**, and the hint at the bottom no longer covers the send button in a narrow window.
+
 ## 0.3.50
 
 - **The whole map stays in view**: while the panel changes size, the map keeps fitting until you move it yourself.

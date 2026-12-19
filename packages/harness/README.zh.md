@@ -21,7 +21,7 @@
 ![Inkmap 剪贴板截图粘贴与自动落盘演示](https://www.zhiyuanv.com/assets/inkmap/demo-paste-zh.gif)
 
 ### 2. 节点内嵌可视化 Mermaid 流程图 + LaTeX 公式 + 表格
-在节点下放置 ` ```mermaid ` 代码块，直接在导图节点内高清渲染流程图、时序图、状态图；打开大图预览可直接点击流程图节点或连线原地改名、`Tab` 新增后继节点、连线或切换形状，实时写回源码：
+在节点下放置 ` ```mermaid ` 代码块，直接在导图节点内高清渲染流程图、时序图、状态图；在画布或大图预览中可直接点击流程图节点或连线原地改名、`Tab` 新增后继节点、连线或切换形状；时序图的参与者、消息、备注，状态图的状态与转换也能直接点击修改，实时写回源码：
 
 ![Inkmap 内嵌 Mermaid 流程图编辑演示](https://www.zhiyuanv.com/assets/inkmap/demo-mermaid-zh.gif)
 
