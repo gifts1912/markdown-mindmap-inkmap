@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.53
+
+- **Antigravity: the refund button works**. "Request 7-day refund" in the account panel was never answered there: the panel stayed greyed out and nothing was refunded. It now refunds and returns to the free plan like everywhere else.
+- **A slow card form comes back into the panel**: when the form takes more than 15 seconds to load, the "Pay in your browser" button is offered, and the form now keeps loading and appears as soon as it is ready (it used to be gone for good).
+- **Dark panel, dark card form**: in a dark theme the card form is drawn dark instead of as a white slab.
+- **Members are no longer given an unpaid order**: an order is prepared ahead of the buy click only once it is known that this account has no Pro.
+
 ## 0.3.52
 
 - **The card form is ready when you press buy**: outside mainland China it starts loading as soon as the Pro window or the account panel appears, and it is shown at its full height (it used to be squeezed to a strip showing only the pay button).
