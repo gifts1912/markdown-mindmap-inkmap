@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.52
+
+- **The card form is ready when you press buy**: outside mainland China it starts loading as soon as the Pro window or the account panel appears, and it is shown at its full height (it used to be squeezed to a strip showing only the pay button).
+- **VS Code and the DeepSeek Harness desktop app: one click to the payment page**. The card form cannot be shown inside these panels, so the buy button opens it directly: in VS Code in the editor's own browser tab, beside the map. No more wait of 15 seconds.
+- **Dark editor, dark map**: in a dark VS Code or DeepSeek Harness a document that names no theme is drawn in the dark theme, with or without Pro.
+- **VS Code: notifications stay off the map**. The first-run tip, the default-editor question and the Pro reminder no longer cover the map or the Pro window. A narrow side panel wraps the toolbar instead of cutting off the account button.
+- **VS Code: open .md files from chat in Inkmap**: the command "Toggle Opening .md Links from Chat in Inkmap" makes a Markdown file clicked in a chat reply open as a map (VS Code 1.120 or later).
+- **DeepSeek Harness: one pane, named tabs**. A second file opens as a tab beside the first map instead of in a pane of its own, each tab shows its file name, and the buttons follow the language Harness is set to.
+
 ## 0.3.51
 
 - **Restructure sequence and state diagrams on the canvas**: besides changing text, give a participant an alias, add a reply to a message (Tab), reverse it, change its arrow or delete it; give a state a next state (Tab), a transition to another state, or delete it. Each change is written back as Mermaid source.
