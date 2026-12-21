@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.54
+
+- **VS Code: the card payment page opens beside the panel**, not over it. Paying no longer hides the Inkmap panel, and the panel is already unlocked when you look back. With two or more editor groups open the page takes a tab as before.
+- **Narrow panels**: the refund confirmation ("Confirm full refund") and error messages are no longer cut off, and the toolbar wraps up to 960 px wide so the account button is always whole.
+
 ## 0.3.53
 
 - **Antigravity: the refund button works**. "Request 7-day refund" in the account panel was never answered there: the panel stayed greyed out and nothing was refunded. It now refunds and returns to the free plan like everywhere else.
