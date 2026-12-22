@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Markdown mindmap & Mermaid flowchart: turn AI Markdown (.md) into an editable mind map, outline & logic chart (Markmap alternative), edit tables & diagrams on canvas, and paste images to .assets/. For VS Code, Cursor & Claude, 100% local.",
-    "version": "0.3.54"
+    "version": "0.3.55"
   },
   "plugins": [
     {
       "name": "inkmap",
       "source": "./packages/claude-plugin",
       "description": "Markdown mindmap & Mermaid flowchart: turn AI Markdown (.md) into an editable mind map, outline & logic chart (Markmap alternative), edit tables & diagrams on canvas, and paste images to .assets/. For VS Code, Cursor & Claude, 100% local.",
-      "version": "0.3.54",
+      "version": "0.3.55",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com"

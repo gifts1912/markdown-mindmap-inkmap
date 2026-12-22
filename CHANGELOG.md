@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.55
+
+- **From the demo to your own file**: under the built-in demo, "Open my document" lists the three Markdown files you changed last, one click to open. The demo does not use up a free open.
+- **A first open that fails no longer hides the invitation**: it stays, says why the file could not be opened (missing, no permission, too large), and offers to retry.
+- The demo and the walkthrough name the buttons as they are called in the editor you are using.
+- Signing in now lasts on computers where the plugin cannot write to the home folder, such as inside a sandbox: Pro no longer shows as locked again after you paid or signed in.
+
 ## 0.3.54
 
 - **VS Code: the card payment page opens beside the panel**, not over it. Paying no longer hides the Inkmap panel, and the panel is already unlocked when you look back. With two or more editor groups open the page takes a tab as before.
