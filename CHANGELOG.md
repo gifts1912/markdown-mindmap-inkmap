@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.56
+
+- **Your own files open twice for free**, with every feature; the third opening needs Pro (it was five). Each opening counts, the same file included. Reloading the panel, switching tabs, saving and the built-in demo do not count, and a file you keep open stays usable however long. If you had already used two or more of the earlier five, you get one more.
+- **No more countdown**: the account button no longer shows how many free openings are left.
+- **A one-time introduction**: the first time you open Inkmap on a computer, a card marked "Promoted" introduces NoteHandoff, our free notes app. One click closes it for good.
+- The Pro window is shorter: it no longer links to Inkmap's own page.
+
 ## 0.3.55
 
 - **From the demo to your own file**: under the built-in demo, "Open my document" lists the three Markdown files you changed last, one click to open. The demo does not use up a free open.

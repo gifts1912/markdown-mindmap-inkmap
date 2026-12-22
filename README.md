@@ -109,7 +109,7 @@ brew install --cask gifts1912/tap/inkmap
 
 ## 🎁 Pro 会员：¥19.9（中国大陆）/ $5.0（海外）终身买断 · 7 天无理由全额退款
 
-- **免费体验**：未开通 Pro 也能打开内置示例导图体验双向编辑，并可免登录**免费打开自己的 Markdown 5 次**（功能完整）；之后打开和编辑自己的文档需要 Pro（文档与图片资产 100% 保存在本机磁盘）。
+- **免费体验**：未开通 Pro 也能打开内置示例导图体验双向编辑，并可免登录**免费打开自己的 Markdown 2 次**（功能完整，同一文件每打开一次都算一次）；之后打开和编辑自己的文档需要 Pro（文档与图片资产 100% 保存在本机磁盘）。
 - **一次买断 · 终身有效**：中国大陆微信支付**终身买断 ¥19.9**，其他地区银行卡**终身买断 \$5.0**，无自动续费，购后 **7 天内支持无理由自助全额退款**。
 - **含三端桌面版 · 全平台一账通用**：开通 **Inkmap Pro** 后，验证同一邮箱即可在 **独立桌面客户端（macOS / Windows / Linux）、Cursor、VS Code、Windsurf、Trae、DeepSeek Harness、Qoder、WorkBuddy、Claude Desktop、Claude Code、OpenAI Codex、Google Antigravity** 全平台自动同步解锁。详见 [官方网站说明](https://www.zhiyuanv.com/inkmap.html)。
 - Mac App Store 版同样为 Apple 内购一次性买断（¥19.9 / \$5.0）。
