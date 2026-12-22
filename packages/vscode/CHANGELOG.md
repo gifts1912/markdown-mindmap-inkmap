@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.57
+
+- **Pro in mainland China is now ¥29.9**, still a one-time lifetime purchase with a 7-day full refund. The reminders in VS Code and DeepSeek Harness and the installer's notes now name the same price as the payment panel. The price elsewhere ($5 by card) has not changed, and Pro you already bought stays yours.
+
 ## 0.3.56
 
 - **Your own files open twice for free**, with every feature; the third opening needs Pro (it was five). Each opening counts, the same file included. Reloading the panel, switching tabs, saving and the built-in demo do not count, and a file you keep open stays usable however long. If you had already used two or more of the earlier five, you get one more.
