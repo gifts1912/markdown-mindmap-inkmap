@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/inkmap",
   "title": "Markdown Mindmap · Inkmap",
-  "description": "Markdown mindmap & Mermaid flowchart: turn AI Markdown (.md) into an editable mind map (Markmap).",
-  "version": "0.3.58",
+  "description": "Markdown mindmap & Mermaid flowchart: grasp long AI Markdown, edit in place (Markmap).",
+  "version": "0.3.59",
   "websiteUrl": "https://zhiyuanv.com/inkmap.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "inkmap-mcp",
-      "version": "0.3.58",
+      "version": "0.3.59",
       "transport": {
         "type": "stdio"
       },

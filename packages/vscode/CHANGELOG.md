@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.59
+
+- **A clearer introduction** in the extension page, the README and every plugin listing: what to do when an AI answer is too long to follow, and how to change tables, flowcharts and images without hunting through the source. The features are the same as in 0.3.58.
+
 ## 0.3.58
 
 - **Recommendations look the same everywhere**: one card with an icon, a title and a line of text, in the panel, the account menu and the Pro window. A click anywhere on the card opens the product's page.

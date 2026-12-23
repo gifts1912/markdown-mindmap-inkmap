@@ -1,7 +1,6 @@
 # Markdown Mindmap · Inkmap (for DeepSeek Harness)
 
-**Drowning in long, messy AI-generated Markdown specs and plans?**  
-**Inkmap** turns complex local Markdown (`.md` / `.markmap.md`) into a **clear, two-way editable mind map** (Markmap alternative) and **visual Mermaid flowchart editor** directly inside the **DeepSeek Harness right sidebar**, with clipboard screenshot paste straight to `<doc>.assets/`.
+**AI answers too long to follow?** **Inkmap** shows a long `.md` or `.markmap.md` file as a **mind map** (an editable Markmap alternative) and draws its **Mermaid flowcharts**, so you can fold away the details and get the point fast. **Editing is as direct as in Word:** click a table cell, a flowchart node or a branch to change it, or paste an image. It all happens in the **DeepSeek Harness right sidebar** and is saved to the same file; pasted images go to `<doc>.assets/`.
 
 ![Inkmap Two-Way Sync Demo](https://www.zhiyuanv.com/assets/inkmap/demo-sync-en.gif)
 

@@ -1,8 +1,8 @@
 {
   "name": "inkmap",
   "displayName": "Markdown 思维导图 · Inkmap",
-  "version": "0.3.58",
-  "description": "Markdown思维导图与Mermaid流程图：把AI长篇Markdown转成双向可编辑脑图、逻辑结构图与大纲，画布原位改表格和流程图、剪贴板贴图存.assets/，9种布局本机运行。",
+  "version": "0.3.59",
+  "description": "Markdown思维导图与Mermaid流程图：AI回复太长、抓不住重点？把.md变成可编辑的脑图和大纲，一眼看清主干；表格、流程图、图片像在Word里一样直接改，自动存回原文件。文件留在本机。",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com"

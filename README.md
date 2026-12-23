@@ -1,8 +1,8 @@
 <div align="center">
   <img src="packages/vscode/images/icon.png" width="84" height="84" alt="Inkmap Logo" />
   <h1>Markdown Mindmap · Inkmap（墨图）</h1>
-  <p><strong>把 AI 生成的冗长复杂 Markdown 秒变条理清晰的可编辑思维导图、可视化 Mermaid 流程图与剪贴板贴图工作台</strong></p>
-  <p><em>Turn long, messy AI Markdown (.md) into a clear, editable mind map, visual Mermaid flowchart &amp; clipboard paste-image workspace across IDEs, Desktop &amp; AI Agents</em></p>
+  <p><strong>把 AI 的长篇回复变成一眼看懂的思维导图；表格、流程图、图片，像在 Word 里一样直接改</strong></p>
+  <p><em>Turn long AI Markdown (.md) into a mind map you can read at a glance, and edit its tables, flowcharts &amp; images in place, as in Word</em></p>
 
   <p>
     <a href="https://www.zhiyuanv.com/inkmap.html"><img src="https://img.shields.io/badge/⚡_在线免安装试玩-Live_Playground-2563eb?style=for-the-badge" alt="Live Playground" /></a>
@@ -22,11 +22,14 @@
 
 <a id="简体中文"></a>
 
-## 为什么程序员都在用 Inkmap 看 AI 文档？
+## AI 写的文档太长？看得快，也改得顺
 
-用 Cursor、Claude Code、Codex 写代码时，AI 智能体动辄输出几百行复杂的 `PLAN.md`、架构设计与重构方案——纯文本大纲层级深、字太密，扫半天抓不住主干逻辑；传统 **Markmap** 只能只读预览不能改；换成 `.xmind` 又变成私有二进制文件，Git 无法 Diff、AI 也无法继续读写。
+AI 的回复、方案和报告动辄几百行，逻辑绕、重点难找。想改也不方便：在长长的 `.md` 源码里先得找到位置，表格要对竖线，流程图要改代码，插图要自己存文件、写路径。
 
-**Inkmap 把冗长杂乱的本地 `.md` 一键变成条理清晰的交互式思维导图，同时保留 100% 纯净的标准 Markdown 文件：**
+- **看得快**：Inkmap 把 `.md` 文件变成思维导图，文中的 Mermaid 流程图直接画出来；不重要的分支先收起，只看主干和重点。
+- **改得顺**：不用在长长的源码里找位置。像在 Word 里一样点哪改哪：改表格、改流程图、粘贴图片，看到的就是改好的样子，自动存回原来的 `.md` 文件。
+
+**改完仍是标准的 Markdown 文件，别的编辑器和 AI 照样能读：**
 
 | 核心维度 | **Inkmap（墨图）** | 传统 Markmap 插件 | 传统脑图软件 (`.xmind`) |
 | :--- | :--- | :--- | :--- |
@@ -120,7 +123,7 @@ brew install --cask gifts1912/tap/inkmap
 
 ## English Guide — Markdown Mindmap · Inkmap
 
-**Turn long, messy AI-generated Markdown (`PLAN.md`, specs, PRDs, architecture notes) into a clear, two-way editable mind map** (**Markmap** alternative), **visual Mermaid flowchart editor**, and **clipboard paste-image workspace** — directly inside **VS Code, Cursor, Windsurf, Trae, the Native Desktop App (macOS / Windows / Linux), Claude Desktop, Claude Code, OpenAI Codex, Google Antigravity, DeepSeek Harness**, or your browser.
+**AI answers too long to follow?** Inkmap shows a long `.md` file as a mind map (an editable **Markmap** alternative) and draws its **Mermaid flowcharts**, so you can fold away the details and get the point fast. **Editing is as direct as in Word:** click a table cell, a flowchart node or a branch to change it, paste an image, and the same `.md` file is saved — inside **VS Code, Cursor, Windsurf, Trae, the Native Desktop App (macOS / Windows / Linux), Claude Desktop, Claude Code, OpenAI Codex, Google Antigravity, DeepSeek Harness**, or your browser.
 
 | Capability | **Inkmap** | Read-Only Markmap | Proprietary `.xmind` Tools |
 | :--- | :--- | :--- | :--- |
