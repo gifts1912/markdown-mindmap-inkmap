@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.58
+
+- **Recommendations look the same everywhere**: one card with an icon, a title and a line of text, in the panel, the account menu and the Pro window. A click anywhere on the card opens the product's page.
+- If signing in cannot be finished after the code was accepted, the message now says to ask for a new code instead of blaming the mail service.
+
 ## 0.3.57
 
 - **Pro in mainland China is now ¥29.9**, still a one-time lifetime purchase with a 7-day full refund. The reminders in VS Code and DeepSeek Harness and the installer's notes now name the same price as the payment panel. The price elsewhere ($5 by card) has not changed, and Pro you already bought stays yours.
