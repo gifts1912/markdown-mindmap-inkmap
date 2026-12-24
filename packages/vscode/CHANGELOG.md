@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.62
+
+- **+ Inkmap links**: a link that cannot be opened now says why: hidden folder, not text, over 5 MiB, or gone.
+- **Flowcharts with Chinese names and no quotes** are drawn in the browser page a **+ Inkmap** link opens, instead of “Cannot render”.
+- **DeepSeek Harness**: the button also appears when a reply changed a single file, and after a full path in backticks, spaces included. A picture or PDF named `.md` is refused without using a free open. Runs without a page get the skill too.
+- **Antigravity**: without Pro the panel starts with the example instead of spending a free open on a file you did not choose, and it follows a dark system. The installer finds an Antigravity that was never started.
+- **VS Code**: ⌘K G / Ctrl+K G also works on a Markdown file selected in the Explorer.
+- **Presenting from a split view** puts the spotlight on the node, and messages no longer cover the step buttons.
+- Narrow panels show the layout, theme and level names in full. Tooltips name the keys of your system.
+
 ## 0.3.61
 
 - **Inkmap inside a Codex or Claude conversation**: without an account, your own first document no longer opens behind a paywall. You get the two full opens as everywhere else, and the paywall that follows has a way back.

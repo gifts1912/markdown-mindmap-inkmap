@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/inkmap",
   "title": "Markdown Mindmap · Inkmap",
   "description": "Markdown mindmap & Mermaid flowchart: grasp long AI Markdown, edit in place (Markmap).",
-  "version": "0.3.61",
+  "version": "0.3.62",
   "websiteUrl": "https://zhiyuanv.com/inkmap.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "inkmap-mcp",
-      "version": "0.3.61",
+      "version": "0.3.62",
       "transport": {
         "type": "stdio"
       },
