@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.60
+
+- **`+ Inkmap` after every Markdown file in a chat, in more apps**: Claude Code, Claude Desktop and Codex now show the same link Cursor, Qoder and Antigravity already had. The Inkmap service tells the AI to add it, so there is nothing to set up.
+- **The link opens your browser**: in every app the mind map now opens in the system browser, also where it used to open in the app's own browser tab or side pane.
+- **VS Code**: right-click a Markdown file and choose **Show as a Clear Logic Chart** (显示为清晰的逻辑图) to open it in Inkmap. `inkmap install --vscode` also registers the Inkmap service with VS Code's chat, so you can ask it to open a file in Inkmap.
+- **DeepSeek Harness on Windows**: a file the AI names with its drive written as `/C:/…`, `/c/…` or `/mnt/c/…` now opens from the button in the conversation, instead of being reported as missing.
+
 ## 0.3.59
 
 - **A clearer introduction** in the extension page, the README and every plugin listing: what to do when an AI answer is too long to follow, and how to change tables, flowcharts and images without hunting through the source. The features are the same as in 0.3.58.

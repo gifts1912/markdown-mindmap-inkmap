@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "inkmap",
   "displayName": "Markdown Mindmap · Inkmap",
-  "version": "0.3.59",
+  "version": "0.3.60",
   "description": "Markdown mindmap & Mermaid flowchart: AI answers too long? See .md as an editable mind map & outline and get the point fast (Markmap alternative); edit tables, flowcharts & images in place, as in Word. For VS Code, Cursor & Claude; local.",
   "author": {
     "name": "Zhiyuan Vision",

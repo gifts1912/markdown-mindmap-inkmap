@@ -1,6 +1,6 @@
 {
   "name": "dsh-inkmap",
-  "version": "0.3.59",
+  "version": "0.3.60",
   "description": "Markdown Mindmap · Inkmap (Markdown 思维导图 · Inkmap): Markdown思维导图与Mermaid流程图，把AI长篇Markdown转成双向可编辑脑图、逻辑结构图与大纲（Markmap alternative），画布原位改表格和流程图、剪贴板贴图存.assets/，9种布局本机运行。",
   "type": "module",
   "icon": "./icon.svg",
