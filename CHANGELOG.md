@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.61
+
+- **Inkmap inside a Codex or Claude conversation**: without an account, your own first document no longer opens behind a paywall. You get the two full opens as everywhere else, and the paywall that follows has a way back.
+- Each map in a conversation stays on its own file: opening another file no longer moves the earlier maps to it or locks them.
+- That panel follows a dark app theme.
+- **+ Inkmap links** keep working after an extension update, are answered by the newest Inkmap on the computer, and open the system browser from WorkBuddy, CodeBuddy and ZCode too.
+
 ## 0.3.60
 
 - **`+ Inkmap` after every Markdown file in a chat, in more apps**: Claude Code, Claude Desktop and Codex now show the same link Cursor, Qoder and Antigravity already had. The Inkmap service tells the AI to add it, so there is nothing to set up.
