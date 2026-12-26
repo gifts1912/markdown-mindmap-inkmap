@@ -1,7 +1,7 @@
 {
   "name": "inkmap",
   "displayName": "Markdown 思维导图 · Inkmap",
-  "version": "0.3.62",
+  "version": "0.3.63",
   "description": "Markdown思维导图与Mermaid流程图：AI回复太长、抓不住重点？把.md变成可编辑的脑图和大纲，一眼看清主干；表格、流程图、图片像在Word里一样直接改，自动存回原文件。文件留在本机。",
   "author": {
     "name": "Zhiyuan Vision",

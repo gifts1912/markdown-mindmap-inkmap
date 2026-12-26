@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.63
+
+- **Account & upgrade views**: streamlined lifetime buyout copy and member account actions across the panel, upgrade dialog, checkout modal and DeepSeek Harness recap bar, removing the in-panel self-service refund button and 7-day refund notices.
+- **DeepSeek Harness narrow split panes**: the Find & Replace bar now wraps cleanly inside narrow side-by-side dock columns instead of clipping past the right edge, and presentation step buttons stay on a single line.
+
 ## 0.3.62
 
 - **+ Inkmap links**: a link that cannot be opened now says why: hidden folder, not text, over 5 MiB, or gone.
