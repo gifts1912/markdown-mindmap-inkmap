@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.65 (2026-12-28)
+
+- Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
+
 ## 0.3.64 (2026-12-28)
 
 - Open the current file after a workspace row is reused, including names containing literal percent escapes or #. Offer a new file selection when a file is missing.
