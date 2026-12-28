@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.64 (2026-12-28)
+
+- Open the current file after a workspace row is reused, including names containing literal percent escapes or #. Offer a new file selection when a file is missing.
+
 ## 0.3.63
 
 - **Account & upgrade views**: streamlined lifetime buyout copy and member account actions across the panel, upgrade dialog, checkout modal and DeepSeek Harness recap bar, removing the in-panel self-service refund button and 7-day refund notices.
