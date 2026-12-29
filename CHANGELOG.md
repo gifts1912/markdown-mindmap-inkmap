@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.66 (2026-12-29)
+
+- Clicking a node now selects the corresponding Markdown lines even when the source pane does not have keyboard focus.
+
 ## 0.3.65 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
