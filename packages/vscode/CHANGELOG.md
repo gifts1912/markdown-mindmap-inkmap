@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.68 - 2026-12-30
+
+- Refresh missing example paths, choose another file, and restore website purchases from the account page.
+
 ## 0.3.66 (2026-12-29)
 
 - Clicking a node now selects the corresponding Markdown lines even when the source pane does not have keyboard focus.
