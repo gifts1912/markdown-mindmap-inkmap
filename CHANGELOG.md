@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.69 - 2026-12-30
+
+- Pass the current host to the recommendation service and count only visible recommendations.
+
 ## 0.3.68 - 2026-12-30
 
 - Refresh missing example paths, choose another file, and restore website purchases from the account page.
