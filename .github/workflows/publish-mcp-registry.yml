@@ -111,16 +111,20 @@ jobs:
           echo "::error::Timed out waiting for inkmap-mcp@${VERSION} on npm."
           exit 1
 
-      - name: Authenticate via GitHub OIDC & Publish
+      # GitHub OIDC only grants io.github.gifts1912/*. Domain authentication
+      # stays on the private release machine; the public workflow verifies it.
+      - name: Verify domain-authenticated MCP Registry release
         run: |
           set -euo pipefail
-          ./mcp-publisher login github-oidc
-          OUT=$(./mcp-publisher publish server.json 2>&1) || {
-            echo "$OUT"
-            if echo "$OUT" | grep -qiE "already exists|duplicate|409"; then
-              echo "Already published on MCP Registry; treating as success."
+          NAME=$(jq -er '.name' server.json)
+          VERSION=$(jq -er '.version' server.json)
+          for i in $(seq 1 30); do
+            if curl -fsS --max-time 10 "https://registry.modelcontextprotocol.io/v0/servers?search=inkmap" |
+              jq -e --arg name "$NAME" --arg version "$VERSION" 'any(.servers[].server; .name == $name and .version == $version)' >/dev/null; then
+              echo "Verified $NAME@$VERSION"
               exit 0
             fi
-            exit 1
-          }
-          echo "$OUT"
+            sleep 10
+          done
+          echo "::error::MCP Registry missing $NAME@$VERSION. Run scripts/publish-mcp-registry.sh inkmap on the release machine."
+          exit 1
