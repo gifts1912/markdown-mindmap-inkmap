@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.71 - 2026-12-30
+
+提高小尺寸导图导出 PNG 的分辨率，保存前检查粘贴的图片能否解码，避免失效选项改变导图布局。
+
+Increase PNG resolution for small diagrams, reject damaged pasted images before saving, and keep the current layout when a stale option is selected.
+
 ## 0.3.70 — 2026-12-30
 
 按当前工作场景推荐相关工具，支持服务端更新推荐内容。菜单卡片实际可见后才记录曝光，独立于任务提示的展示频率。
